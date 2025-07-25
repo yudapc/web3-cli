@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "commander": "^14.0.0",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.15.0"
+  },
+  "name": "web3-cli",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "create:wallet:eth": "node src/index.js eth create-wallet",
+    "create:wallet:bsc": "node src/index.js bsc create-wallet",
+    "create:wallet:base": "node src/index.js base create-wallet",
+    "balance:eth": "node src/index.js eth balance",
+    "balance:bsc": "node src/index.js bsc balance",
+    "balance:base": "node src/index.js base balance",
+    "send:eth": "node src/index.js eth transfer",
+    "send:bsc": "node src/index.js bsc transfer",
+    "send:base": "node src/index.js base transfer",
+    "restore:wallet:eth": "node src/index.js eth restore",
+    "restore:wallet:bsc": "node src/index.js bsc restore",
+    "restore:wallet:base": "node src/index.js base restore"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
